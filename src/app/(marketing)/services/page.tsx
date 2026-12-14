@@ -150,12 +150,12 @@ const additionalServices: AdditionalService[] = [
     },
     {
         service: "Enterprise cloud hosting",
-        description: "High-speed NVMe hosting with 99.9% uptime SLA, CDN, and SSL.",
+        description: "High-speed NVMe hosting with CDN and SSL.",
         price: "$80 - $300/yr",
     },
     {
         service: "Continuous system maintenance",
-        description: "Proactive security patching, daily backups, and SLA support.",
+        description: "Security patching, scheduled backups, and ongoing technical support.",
         price: "$30 - $100+/mo",
     },
 ];

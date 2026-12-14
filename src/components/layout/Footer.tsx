@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, MapPin, Linkedin, Twitter, Github } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 
 const footerLinks = {
   capabilities: [
@@ -21,12 +21,6 @@ const footerLinks = {
     { name: "Contact & demo", href: "/contact" },
   ],
 };
-
-const socialLinks = [
-  { name: "GitHub", href: "https://github.com", icon: Github },
-  { name: "LinkedIn", href: "https://linkedin.com", icon: Linkedin },
-  { name: "Twitter", href: "https://twitter.com", icon: Twitter },
-];
 
 export function Footer() {
   return (
@@ -60,22 +54,6 @@ export function Footer() {
             <div className="flex items-center gap-2 text-xs text-[#5F5A55] dark:text-[#A09A93]">
               <MapPin className="h-3.5 w-3.5 text-[#D4693A]" />
               <span>Harare, Zimbabwe · Global Remote</span>
-            </div>
-
-            {/* Social Icons */}
-            <div className="flex items-center gap-2.5 pt-2">
-              {socialLinks.map((social) => (
-                <a
-                  key={social.name}
-                  href={social.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-9 h-9 rounded-full border border-[#EAE4DE] dark:border-[#2B2724] flex items-center justify-center text-[#5F5A55] hover:text-[#141210] dark:text-[#A09A93] dark:hover:text-[#FAF7F4] hover:bg-black/5 dark:hover:bg-white/5 transition-colors"
-                  aria-label={social.name}
-                >
-                  <social.icon className="h-4 w-4" />
-                </a>
-              ))}
             </div>
           </div>
 
@@ -137,14 +115,6 @@ export function Footer() {
               >
                 <Mail className="h-4 w-4" />
               </button>
-            </div>
-
-            {/* Operational Status Readout */}
-            <div className="flex items-center gap-2 pt-2 text-xs text-[#5F5A55] dark:text-[#A09A93]">
-              <span className="relative flex h-2 w-2">
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-[#D4693A]" />
-              </span>
-              <span>All production systems operational</span>
             </div>
           </div>
 

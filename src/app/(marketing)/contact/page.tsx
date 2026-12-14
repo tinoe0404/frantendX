@@ -5,7 +5,7 @@ import { buildPageMetadata, buildBreadcrumbs } from "@/lib/seo";
 export const metadata = buildPageMetadata({
   title: "Contact us",
   description:
-    "Get in touch with Frantiva Technologies for your next software project. We build custom web apps, mobile apps, AI agents, and enterprise software from Harare, Zimbabwe. Response within 24 hours.",
+    "Get in touch with Frantiva Technologies for your next software project. We build custom web apps, mobile apps, AI agents, and enterprise software from Harare, Zimbabwe.",
   path: "/contact",
   ogTitle: "Contact Frantiva Technologies — Start Your Next Project",
   ogDescription:

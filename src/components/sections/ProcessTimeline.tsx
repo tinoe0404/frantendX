@@ -21,7 +21,7 @@ const steps = [
   {
     step: "4",
     title: "Deployment",
-    description: "Execute zero-downtime production launches, security audits, and continuous SLA monitoring.",
+    description: "Coordinate production launches, quality checks, and ongoing monitoring.",
   },
 ];
 

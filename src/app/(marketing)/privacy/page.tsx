@@ -125,7 +125,7 @@ export default function PrivacyPage() {
                 </p>
                 <ul className="list-disc pl-5 space-y-2">
                   <li>Strict TLS/HTTPS encryption across all public endpoints and API interfaces.</li>
-                  <li>Database encryption at rest and isolated VPC networking for persistence layers.</li>
+                  <li>Access-controlled storage and encrypted connections for persistence layers.</li>
                   <li>Role-based access control (RBAC) ensuring only authorized technical directors review customer inquiry data.</li>
                   <li>Continuous automated vulnerability scanning and dependency patching.</li>
                 </ul>
@@ -177,7 +177,7 @@ export default function PrivacyPage() {
               <div className="space-y-4 text-sm text-[#5F5A55] dark:text-[#A09A93]">
                 <div className="flex items-start gap-3">
                   <Lock className="h-4 w-4 text-[#D4693A] mt-0.5 shrink-0" />
-                  <span>Defensive SSL encryption enforced across every protocol.</span>
+                  <span>HTTPS encryption enforced across our website and web endpoints.</span>
                 </div>
                 <div className="flex items-start gap-3">
                   <Eye className="h-4 w-4 text-[#D4693A] mt-0.5 shrink-0" />
@@ -189,7 +189,7 @@ export default function PrivacyPage() {
                 </div>
                 <div className="flex items-start gap-3">
                   <RefreshCw className="h-4 w-4 text-[#D4693A] mt-0.5 shrink-0" />
-                  <span>Instant data deletion support upon verified client request.</span>
+                  <span>Data deletion support upon verified client request.</span>
                 </div>
               </div>
 

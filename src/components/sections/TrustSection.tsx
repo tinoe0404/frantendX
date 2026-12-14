@@ -71,7 +71,7 @@ export function TrustSection() {
                   Client Retention Rate
                 </p>
                 <p className="text-xs text-[#666666] dark:text-[#8E8E8E]">
-                  Multi-year enterprise engagements &amp; SLA compliance
+                  Long-term client partnerships and ongoing support
                 </p>
               </div>
             </motion.div>
