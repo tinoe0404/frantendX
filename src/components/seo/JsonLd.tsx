@@ -9,7 +9,7 @@ export default function JsonLd() {
     legalName: "Frantiva Technologies (Private) Limited",
     url: SITE_URL,
     logo: `${SITE_URL}/images/logo.png`,
-    email: "info@frantendxsolutions.co.zw",
+    email: "tinochan06@gmail.com",
     telephone: "+263780885780",
     foundingLocation: {
       "@type": "Place",
@@ -26,7 +26,7 @@ export default function JsonLd() {
         "@type": "ContactPoint",
         telephone: "+263780885780",
         contactType: "sales",
-        email: "info@frantendxsolutions.co.zw",
+        email: "tinochan06@gmail.com",
         availableLanguage: ["English"],
         areaServed: ["ZW", "ZA", "BW", "MZ", "NA"],
       },
@@ -52,7 +52,7 @@ export default function JsonLd() {
     name: "Frantiva Technologies",
     url: SITE_URL,
     image: `${SITE_URL}/images/logo.png`,
-    email: "info@frantendxsolutions.co.zw",
+    email: "tinochan06@gmail.com",
     telephone: "+263780885780",
     priceRange: "$$",
     address: {

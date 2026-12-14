@@ -145,7 +145,7 @@ const websiteTypes: WebsiteType[] = [
 const additionalServices: AdditionalService[] = [
     {
         service: "Domain registration",
-        description: ".com, .co.zw, and international extensions registered in your name.",
+        description: ".com, .co.zw, and international domain extensions.",
         price: "$6 - $30/yr",
     },
     {
@@ -180,10 +180,6 @@ const pricingFactors: PricingFactor[] = [
 ];
 
 const faqs: FAQ[] = [
-    {
-        question: "Why are domain and hosting costs billed separately?",
-        answer: "To guarantee you maintain 100% legal ownership of your digital assets. By keeping infrastructure accounts in your name, you avoid vendor lock-in and retain full freedom over your domains and codebases at all times.",
-    },
     {
         question: "Can we start small and scale our platform later?",
         answer: "Yes. Every architecture we design is built with forward compatibility in mind. You can start with a core business website and seamlessly introduce e-commerce, custom customer portals, or autonomous AI agents as your operations grow.",
@@ -275,21 +271,6 @@ export default function ServicesPage() {
                         </Link>
                     </div>
                 </section>
-
-                {/* Ownership Notice */}
-                <div className="mb-20 rounded-[24px] border border-[#EAE4DE] dark:border-[#2B2724] bg-[#FFFFFF] dark:bg-[#1D1A17] p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-                    <div>
-                        <span className="font-headline font-bold text-base tracking-[-0.005em] [word-spacing:0.08em] text-[#141210] dark:text-[#FAF7F4] block mb-1">
-                            100% asset ownership guarantee
-                        </span>
-                        <p className="text-sm text-[#5F5A55] dark:text-[#A09A93] max-w-[56ch] [text-wrap:pretty]">
-                            Domain registration and dedicated hosting are provisioned in your name so your enterprise retains absolute control over its code and data.
-                        </p>
-                    </div>
-                    <span className="text-xs font-mono font-semibold uppercase tracking-wider text-[#D4693A] shrink-0">
-                        Zero vendor lock-in
-                    </span>
-                </div>
 
                 {/* Packages Section */}
                 <section id="packages" className="mb-24 md:mb-32">

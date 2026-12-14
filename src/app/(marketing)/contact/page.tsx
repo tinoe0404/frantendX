@@ -74,16 +74,10 @@ export default function ContactPage() {
                       Email inquiries
                     </h3>
                     <a
-                      href="mailto:info@frantendxsolutions.co.zw"
+                      href="mailto:tinochan06@gmail.com"
                       className="block text-sm text-[#5F5A55] dark:text-[#A09A93] hover:text-[#141210] dark:hover:text-[#FAF7F4] transition-colors"
                     >
-                      info@frantendxsolutions.co.zw
-                    </a>
-                    <a
-                      href="mailto:billing@frantendxsolutions.co.zw"
-                      className="block text-sm text-[#5F5A55] dark:text-[#A09A93] hover:text-[#141210] dark:hover:text-[#FAF7F4] transition-colors mt-0.5"
-                    >
-                      billing@frantendxsolutions.co.zw
+                      tinochan06@gmail.com
                     </a>
                   </div>
                 </div>

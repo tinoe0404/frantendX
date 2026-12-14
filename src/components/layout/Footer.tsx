@@ -159,9 +159,6 @@ export function Footer() {
             <Link href="/privacy" className="hover:text-[#141210] dark:hover:text-[#FAF7F4] transition-colors">
               Privacy Policy
             </Link>
-            <Link href="/terms" className="hover:text-[#141210] dark:hover:text-[#FAF7F4] transition-colors">
-              Terms of Service
-            </Link>
           </div>
         </div>
 

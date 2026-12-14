@@ -153,8 +153,8 @@ export default function PrivacyPage() {
                 </p>
                 <p>
                   To exercise any of these rights, contact our engineering management office at{" "}
-                  <a href="mailto:info@frantendxsolutions.co.zw" className="text-[#D4693A] hover:underline">
-                    info@frantendxsolutions.co.zw
+                  <a href="mailto:tinochan06@gmail.com" className="text-[#D4693A] hover:underline">
+                    tinochan06@gmail.com
                   </a>.
                 </p>
               </div>

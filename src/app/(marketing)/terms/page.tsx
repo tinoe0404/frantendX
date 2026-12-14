@@ -1,14 +1,20 @@
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import { ArrowLeft, CheckCircle2, FileText, Scale, Shield, Terminal } from "lucide-react";
 import { buildPageMetadata, buildBreadcrumbs } from "@/lib/seo";
 
-export const metadata = buildPageMetadata({
-  title: "Terms of service",
-  description:
-    "Terms of Service for Frantiva Technologies. Read our commercial engagement policies, intellectual property rights, asset ownership guarantees, and engineering delivery standards.",
-  path: "/terms",
-  ogTitle: "Terms of Service — Frantiva Technologies",
-});
+const TERMS_PAGE_ENABLED = false;
+
+export const metadata = {
+  ...buildPageMetadata({
+    title: "Terms of service",
+    description:
+      "Terms of Service for Frantiva Technologies. Read our commercial engagement policies, intellectual property rights, asset ownership guarantees, and engineering delivery standards.",
+    path: "/terms",
+    ogTitle: "Terms of Service — Frantiva Technologies",
+  }),
+  robots: { index: false, follow: false },
+};
 
 const breadcrumbs = buildBreadcrumbs([
   { name: "Home", path: "/" },
@@ -16,6 +22,10 @@ const breadcrumbs = buildBreadcrumbs([
 ]);
 
 export default function TermsPage() {
+  if (!TERMS_PAGE_ENABLED) {
+    notFound();
+  }
+
   const lastUpdated = "November 25, 2026";
 
   return (

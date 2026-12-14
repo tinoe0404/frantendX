@@ -66,7 +66,7 @@ export async function submitContactForm(data: ContactFormValues) {
 
             await transporter.sendMail({
                 from: process.env.SMTP_USER, // Sender address matching the authenticated user to avoid spam filters
-                to: "info@frantendxsolutions.co.zw", // Your receiving email
+                to: "tinochan06@gmail.com", // Your receiving email
                 replyTo: email, // Reply to the user's email
                 subject: `New Inquiry from ${name} - ${service}`,
                 html: emailHtml,
